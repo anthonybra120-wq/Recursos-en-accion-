@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Recursos en Acción</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 Recursos en Acción</h1>
+  <p>Juego educativo sobre recursos didácticos</p>
+
+  <div class="quiz">
+    <h2>Fundamentos</h2>
+    <p id="pregunta"></p>
+    <div id="opciones"></div>
+    <p id="resultado"></p>
+  </div>
+
+  <div class="timeline">
+    <h2>Evolución Tecnológica</h2>
+    <p>Haz clic en un recurso para aprender:</p>
+    <ul>
+      <li onclick="explicar('Pizarra')">🖊️ Pizarra</li>
+      <li onclick="explicar('Retroproyector')">📽️ Retroproyector</li>
+      <li onclick="explicar('Computadora')">💻 Computadora</li>
+      <li onclick="explicar('Internet')">🌐 Internet</li>
+      <li onclick="explicar('Realidad Aumentada')">🕶️ Realidad Aumentada</li>
+    </ul>
+    <p id="explicacion"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
