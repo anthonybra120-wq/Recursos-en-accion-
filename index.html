@@ -9,24 +9,19 @@
   <h1>🎮 Recursos en Acción</h1>
   <p>Juego educativo sobre recursos didácticos</p>
 
-  <div class="quiz">
-    <h2>Fundamentos</h2>
+  <div id="juego">
+    <h2 id="nivel"></h2>
     <p id="pregunta"></p>
     <div id="opciones"></div>
     <p id="resultado"></p>
+    <button id="siguiente" onclick="siguientePregunta()">➡️ Siguiente</button>
   </div>
 
-  <div class="timeline">
-    <h2>Evolución Tecnológica</h2>
-    <p>Haz clic en un recurso para aprender:</p>
-    <ul>
-      <li onclick="explicar('Pizarra')">🖊️ Pizarra</li>
-      <li onclick="explicar('Retroproyector')">📽️ Retroproyector</li>
-      <li onclick="explicar('Computadora')">💻 Computadora</li>
-      <li onclick="explicar('Internet')">🌐 Internet</li>
-      <li onclick="explicar('Realidad Aumentada')">🕶️ Realidad Aumentada</li>
-    </ul>
-    <p id="explicacion"></p>
+  <div id="sopa" style="display:none;">
+    <h2>🧩 Nivel 7: Sopa de Letras</h2>
+    <p>Encuentra las palabras relacionadas con recursos didácticos:</p>
+    <canvas id="sopaCanvas" width="400" height="400"></canvas>
+    <p id="palabras">Palabras: FUNDAMENTOS, DIDACTICO, TECNOLOGIA, INTERNET</p>
   </div>
 
   <script src="script.js"></script>

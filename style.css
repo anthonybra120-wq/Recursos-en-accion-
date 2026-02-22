@@ -1,16 +1,26 @@
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Poppins', sans-serif;
   text-align: center;
-  background: #eef;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  color: #fff;
 }
-.quiz, .timeline {
-  margin: 20px;
+#juego, #sopa {
+  background: rgba(0,0,0,0.6);
   padding: 20px;
-  background: #fff;
-  border-radius: 8px;
+  border-radius: 12px;
+  margin: 30px auto;
+  width: 80%;
 }
 button {
-  margin: 5px;
-  padding: 10px;
+  margin: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #ff9800;
+  color: #fff;
   cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #e65100;
 }
